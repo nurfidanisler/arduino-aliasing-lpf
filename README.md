@@ -5,8 +5,8 @@ To show that a tone above half the sampling frequency appears at a false frequen
 
 ## Hardware
 Arduino Uno and a microphone sound sensor (analog out -> A0, VCC -> 5V, GND -> GND). Sound source: tones played from a phone held close to the microphone.
-![Setup](setup.jpg)
-![Serial Monitor output](serial.png)
+
+![Setup and Serial Monitor output](setup_and_output.png)
 
 ## Method
 - ADC reference: 1.1 V (`INTERNAL`)
